@@ -81,7 +81,7 @@ https://link3.cc/aichatgpt
 
 2. 需要有一个能接收短信的国外手机码，在上述网络环境之外的地区手机号都不可以使用，美国、加拿大的虚拟号码也不可以使用（亲测不通过）。网上很多教程分享的sms接码平台都玩烂了一个号码都没有用，浪费时间。
 
-3. 需要国外ChatGPT共享账号的，可以看我前天写的ChatGPT 注册教程里有提到，[可以参考我的云笔记](https://share.weiyun.com/0mtW0MKF)！！
+3. 需要国外ChatGPT**免费账号**的，可以看我前天写的ChatGPT 注册教程里有提到，[可以参考我的云笔记](https://share.weiyun.com/0mtW0MKF)！！
 ![image](https://github.com/aichatgptai/skills-communicate-using-markdown/assets/132563553/66e7a1ed-e845-4c18-89b2-315b8c8b21d5)
 
 
